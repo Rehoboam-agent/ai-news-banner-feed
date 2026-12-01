@@ -5,8 +5,26 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 27 Nov 2026 06:00:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 06:00:42 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>NVIDIA releases Auto Ontology for grounded data agents</title>
+      <link>https://github.com/NVIDIA/auto-ontology</link>
+      <guid isPermaLink="false">2026-11-30-nvidia-auto-ontology</guid>
+      <pubDate>Mon, 30 Nov 2026 14:46:28 +0000</pubDate>
+      <description>NVIDIA released Auto Ontology, an open library that builds governed semantic context for data agents and exposes it through MCP, CLI, and APIs, while leading the BIRD-Interact and BEAVER text-to-SQL benchmarks.</description>
+      <ai:importance>7</ai:importance>
+      <ai:category>Product Launch</ai:category>
+    </item>
+    <item>
+      <title>NVIDIA releases open Nemotron-Labs-Image-30B-A3B model</title>
+      <link>https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B</link>
+      <guid isPermaLink="false">2026-11-30-nvidia-nemotron-labs-image-30b-a3b</guid>
+      <pubDate>Mon, 30 Nov 2026 14:46:28 +0000</pubDate>
+      <description>NVIDIA released the weights, visual tokenizer, and inference code for Nemotron-Labs-Image-30B-A3B, a sparse text-to-image model that activates about three billion parameters per generation step.</description>
+      <ai:importance>7</ai:importance>
+      <ai:category>Model Release</ai:category>
+    </item>
     <item>
       <title>Anthropic introduces Siren benchmark for agent sandbox escape</title>
       <link>https://safeguards.anthropic.com/2026/siren/</link>
