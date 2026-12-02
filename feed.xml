@@ -5,8 +5,26 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 06:00:42 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:00:36 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>Anthropic delays next model training cycle for safety work</title>
+      <link>https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/</link>
+      <guid isPermaLink="false">2026-12-01-anthropic-delays-model-training-safety</guid>
+      <pubDate>Tue, 01 Dec 2026 14:30:18 +0000</pubDate>
+      <description>Anthropic delayed pretraining of its next model from November to January to strengthen alignment, monitoring, internal security, and safeguards, with a further delay possible if its goals are not met.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Safety &amp; Security</ai:category>
+    </item>
+    <item>
+      <title>Anthropic research finds weakness in proposed quantum-proof encryption</title>
+      <link>https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e</link>
+      <guid isPermaLink="false">2026-12-01-anthropic-quantum-proof-encryption-weakness</guid>
+      <pubDate>Tue, 01 Dec 2026 11:32:14 +0000</pubDate>
+      <description>Anthropic research found that some proposed post-quantum encryption protections may be less robust than believed, highlighting a theoretical risk for future cryptographic systems rather than an immediate threat to current encryption.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Safety &amp; Security</ai:category>
+    </item>
     <item>
       <title>NVIDIA releases Auto Ontology for grounded data agents</title>
       <link>https://github.com/NVIDIA/auto-ontology</link>
