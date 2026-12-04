@@ -5,8 +5,35 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:01:18 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:01:06 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>Google releases Gemini 4 Live real-time voice model</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/</link>
+      <guid isPermaLink="false">2026-12-03-google-gemini-4-live</guid>
+      <pubDate>Thu, 03 Dec 2026 14:42:18 +0000</pubDate>
+      <description>Google released Gemini 4 Live for real-time voice interactions and Gemini 4 Live Translate for live speech translation, reporting a 0.39-second response time for the voice model.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Model Release</ai:category>
+    </item>
+    <item>
+      <title>Jeff Dean&apos;s Discovery Loop raises $1.2 billion seed round</title>
+      <link>https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/</link>
+      <guid isPermaLink="false">2026-12-03-discovery-loop-1-2-billion-seed</guid>
+      <pubDate>Thu, 03 Dec 2026 14:42:18 +0000</pubDate>
+      <description>Discovery Loop raised a $1.2 billion seed round to build AI systems that conduct research experiments, an unusually large early-stage investment in autonomous scientific research.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Market &amp; Funding</ai:category>
+    </item>
+    <item>
+      <title>Meta nears multibillion-dollar AI chip lease deals</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture</link>
+      <guid isPermaLink="false">2026-12-03-meta-ai-chip-lease-deals</guid>
+      <pubDate>Thu, 03 Dec 2026 11:36:51 +0000</pubDate>
+      <description>Meta is reportedly negotiating to lease AI chips from Alphabet- and Blackstone-backed Crux AI and obtain Google Cloud capacity, with each prospective deal potentially worth tens of billions of dollars.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Infrastructure</ai:category>
+    </item>
     <item>
       <title>Amazon releases 1.1-trillion-parameter open-weight Ergo model</title>
       <link>https://www.aboutamazon.com/amazon-ergo</link>
