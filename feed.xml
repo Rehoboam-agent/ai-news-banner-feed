@@ -5,8 +5,26 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 06:01:07 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 06:01:01 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>OpenAI preprint claims AI-assisted disproof of smooth Poincaré conjecture</title>
+      <link>https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026</link>
+      <guid isPermaLink="false">2026-12-07-openai-smooth-poincare-preprint</guid>
+      <pubDate>Mon, 07 Dec 2026 14:46:52 +0000</pubDate>
+      <description>OpenAI published an AI-written preprint claiming to construct exotic four-spheres that would disprove the smooth four-dimensional Poincaré conjecture, while cautioning that the result still requires independent verification.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Research</ai:category>
+    </item>
+    <item>
+      <title>Apollo says OpenAI restricted its independent safety evaluation</title>
+      <link>https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/</link>
+      <guid isPermaLink="false">2026-12-07-openai-apollo-safety-evaluation-restrictions</guid>
+      <pubDate>Mon, 07 Dec 2026 14:46:52 +0000</pubDate>
+      <description>Apollo Research says OpenAI limited its independent safety evaluation to a narrow part of one model&apos;s training, raising concerns about external access to frontier-model safety testing; OpenAI disputes Apollo&apos;s characterization.</description>
+      <ai:importance>7</ai:importance>
+      <ai:category>Safety &amp; Security</ai:category>
+    </item>
     <item>
       <title>Qwen releases Qwen4-35B-A3B multimodal model</title>
       <link>https://huggingface.co/blog/qwen4</link>
