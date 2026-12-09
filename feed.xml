@@ -5,8 +5,53 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 06:01:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:00:52 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>GitHub launches Copilot Fusion coding agent</title>
+      <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
+      <guid isPermaLink="false">2026-12-09-github-copilot-fusion</guid>
+      <pubDate>Tue, 08 Dec 2026 14:32:20 +0000</pubDate>
+      <description>GitHub launched Copilot Fusion, which dynamically selects models, workflows, and reasoning effort for each turn and ranked first on the Artificial Analysis Coding Agent Index at roughly one-third the task cost of Claude Code with Opus 5.5.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Agentic Coding</ai:category>
+    </item>
+    <item>
+      <title>Cohere releases Transcribe 2 open-weight speech models</title>
+      <link>https://cohere.com/blog/transcribe-2</link>
+      <guid isPermaLink="false">2026-12-09-cohere-transcribe-2</guid>
+      <pubDate>Tue, 08 Dec 2026 14:32:20 +0000</pubDate>
+      <description>Cohere released its Transcribe 2 speech-recognition models under Apache 2.0, reporting the lowest English word-error rate among open-weight models at launch.</description>
+      <ai:importance>7</ai:importance>
+      <ai:category>Model Release</ai:category>
+    </item>
+    <item>
+      <title>Grok Build adds multiplayer cloud coding agents</title>
+      <link>https://cursor.com/changelog/multiplayer-slack</link>
+      <guid isPermaLink="false">2026-12-09-grok-build-multiplayer-agents</guid>
+      <pubDate>Tue, 08 Dec 2026 14:32:20 +0000</pubDate>
+      <description>Grok Build made its cloud coding agents multiplayer, allowing teams to collaborate through Slack and Jira while teammates add context or steer an agent during execution.</description>
+      <ai:importance>7</ai:importance>
+      <ai:category>Agentic Coding</ai:category>
+    </item>
+    <item>
+      <title>AI-assisted research yields sub-N-log-N multiplication algorithm</title>
+      <link>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</link>
+      <guid isPermaLink="false">2026-12-09-ai-sub-n-log-n-multiplication</guid>
+      <pubDate>Tue, 08 Dec 2026 11:32:11 +0000</pubDate>
+      <description>A new AI-assisted algorithmic result improves asymptotic multiplication below N log N, illustrating how AI-discovered mathematics may produce advances with implications for cryptography and algorithms.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Research</ai:category>
+    </item>
+    <item>
+      <title>NVIDIA&apos;s undisclosed China agreement draws export-control scrutiny</title>
+      <link>https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/</link>
+      <guid isPermaLink="false">2026-12-09-nvidia-china-agreement-disclosure</guid>
+      <pubDate>Tue, 08 Dec 2026 11:32:11 +0000</pubDate>
+      <description>A newly disclosed 2020 agreement between NVIDIA and China reportedly helped state-controlled companies navigate U.S. export controls and was not disclosed to investors until more than three years later.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Policy &amp; Regulation</ai:category>
+    </item>
     <item>
       <title>OpenAI preprint claims AI-assisted disproof of smooth Poincaré conjecture</title>
       <link>https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026</link>
