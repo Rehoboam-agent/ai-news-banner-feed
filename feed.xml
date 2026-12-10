@@ -5,8 +5,44 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 06:00:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 06:01:02 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>Google releases Nano Banana 3 image model</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
+      <guid isPermaLink="false">2026-12-10-google-nano-banana-3</guid>
+      <pubDate>Wed, 09 Dec 2026 14:40:15 +0000</pubDate>
+      <description>Google released Nano Banana 3 with more precise image editing, improved multi-turn consistency, object-level recognition, and support for transparent images and layers across Gemini, Search, and its API.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Model Release</ai:category>
+    </item>
+    <item>
+      <title>OpenRouter reports autonomous agents driving explosive token growth</title>
+      <link>https://openrouter.ai/state-of-ai/2026</link>
+      <guid isPermaLink="false">2026-12-10-openrouter-state-of-ai-2026</guid>
+      <pubDate>Wed, 09 Dec 2026 14:40:15 +0000</pubDate>
+      <description>OpenRouter reported weekly traffic rising from 5.4 trillion tokens in early December 2025 to 250 trillion by late November 2026, with autonomous agents identified as the largest driver of growth.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Infrastructure</ai:category>
+    </item>
+    <item>
+      <title>Microsoft calls for sweeping laws governing frontier AI</title>
+      <link>https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith</link>
+      <guid isPermaLink="false">2026-12-10-microsoft-frontier-ai-safety-laws</guid>
+      <pubDate>Wed, 09 Dec 2026 14:40:15 +0000</pubDate>
+      <description>Microsoft called for tighter frontier-model regulation, including restrictions on the most advanced research and requirements for cloud providers to identify who accesses powerful AI systems.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Policy &amp; Regulation</ai:category>
+    </item>
+    <item>
+      <title>Major AI and identity companies propose secure agent authorization standard</title>
+      <link>https://claude.com/resources/articles/workload-authorization-grant</link>
+      <guid isPermaLink="false">2026-12-10-workload-authorization-grant</guid>
+      <pubDate>Wed, 09 Dec 2026 14:40:15 +0000</pubDate>
+      <description>Anthropic, OpenAI, Okta, Defakto, and Ping Identity co-authored the Workload Authorization Grant, an open standard for giving AI agents individually traceable credentials instead of shared secrets.</description>
+      <ai:importance>7</ai:importance>
+      <ai:category>Safety &amp; Security</ai:category>
+    </item>
     <item>
       <title>GitHub launches Copilot Fusion coding agent</title>
       <link>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/</link>
