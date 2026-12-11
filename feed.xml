@@ -5,8 +5,44 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:01:02 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 06:00:50 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>AI-assisted research advances the Yang-Mills Millennium Problem</title>
+      <link>https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/</link>
+      <guid isPermaLink="false">2026-12-11-ai-yang-mills-advance</guid>
+      <pubDate>Thu, 10 Dec 2026 14:39:03 +0000</pubDate>
+      <description>Researchers using internal OpenAI and Anthropic models established rigorous new constructions in quantum field theory, advancing parts of the Yang-Mills Millennium Problem while leaving the full problem unresolved.</description>
+      <ai:importance>9</ai:importance>
+      <ai:category>Research</ai:category>
+    </item>
+    <item>
+      <title>Claude helps identify a new dwarf-planet candidate</title>
+      <link>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</link>
+      <guid isPermaLink="false">2026-12-11-anthropic-dwarf-planet-candidate</guid>
+      <pubDate>Thu, 10 Dec 2026 14:39:03 +0000</pubDate>
+      <description>Anthropic reported that Claude analyzed nearly three years of public astronomical data and found a bright candidate dwarf planet beyond Neptune, illustrating AI&apos;s growing role in scientific discovery.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Research</ai:category>
+    </item>
+    <item>
+      <title>Google expands Gemini Agent worldwide and into Workspace</title>
+      <link>https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/</link>
+      <guid isPermaLink="false">2026-12-11-google-gemini-agent-workspace</guid>
+      <pubDate>Thu, 10 Dec 2026 14:39:03 +0000</pubDate>
+      <description>Google expanded its Gemini business agent worldwide and embedded it in Workspace apps including Gmail and Sheets, extending agentic automation into its core productivity suite.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Product Launch</ai:category>
+    </item>
+    <item>
+      <title>Meta opens a universal foundation model of human brain activity</title>
+      <link>https://aidemos.atmeta.com/universal-brain/blog/</link>
+      <guid isPermaLink="false">2026-12-11-meta-universal-brain-model</guid>
+      <pubDate>Thu, 10 Dec 2026 11:36:49 +0000</pubDate>
+      <description>Meta released a Universal Brain Model trained on 113,000 hours of recordings from more than 35,000 people, along with code and benchmarks for cognitive and clinical neuroscience research.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Research</ai:category>
+    </item>
     <item>
       <title>Google releases Nano Banana 3 image model</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/</link>
