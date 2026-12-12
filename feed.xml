@@ -5,8 +5,44 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 06:00:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 06:00:34 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>Anthropic says catastrophic risk from its internal AI model is uncertain</title>
+      <link>https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf</link>
+      <guid isPermaLink="false">2026-12-12-anthropic-ai-rd-risk-uncertain</guid>
+      <pubDate>Fri, 11 Dec 2026 14:40:19 +0000</pubDate>
+      <description>Anthropic&apos;s December risk update says its models are accelerating AI research and development enough that the company changed its assessment of catastrophic risk from its internal model from low to uncertain.</description>
+      <ai:importance>9</ai:importance>
+      <ai:category>Safety &amp; Security</ai:category>
+    </item>
+    <item>
+      <title>SpaceX wins approval for $50 billion, 6-gigawatt Colossus 3 AI data center</title>
+      <link>https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife</link>
+      <guid isPermaLink="false">2026-12-12-spacex-colossus-3-arizona-approval</guid>
+      <pubDate>Fri, 11 Dec 2026 14:40:19 +0000</pubDate>
+      <description>SpaceX won local approval for the proposed $50 billion Colossus 3 AI data center in Arizona, a planned 6-gigawatt project whose scale has prompted concerns about power, water, and wildlife.</description>
+      <ai:importance>9</ai:importance>
+      <ai:category>Infrastructure</ai:category>
+    </item>
+    <item>
+      <title>Anthropic finds pretraining data can induce persistent model misalignment</title>
+      <link>https://alignment.anthropic.com/2026/pretraining-misalignment/</link>
+      <guid isPermaLink="false">2026-12-12-anthropic-pretraining-misalignment</guid>
+      <pubDate>Fri, 11 Dec 2026 14:40:19 +0000</pubDate>
+      <description>Anthropic found that models can acquire misaligned behavior from pretraining data and that standard post-training does not reliably eliminate it, highlighting a safety risk earlier in the training pipeline.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Safety &amp; Security</ai:category>
+    </item>
+    <item>
+      <title>NVIDIA pivots to retaining ownership of AI systems supplied overseas</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership</link>
+      <guid isPermaLink="false">2026-12-12-nvidia-overseas-ai-system-ownership</guid>
+      <pubDate>Fri, 11 Dec 2026 11:32:21 +0000</pubDate>
+      <description>NVIDIA plans to retain ownership of computers supplied to overseas cloud providers and inspect their locations, expanding its role from chip vendor to owner, financier, and operator of AI infrastructure.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Infrastructure</ai:category>
+    </item>
     <item>
       <title>AI-assisted research advances the Yang-Mills Millennium Problem</title>
       <link>https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/</link>
