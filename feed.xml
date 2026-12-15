@@ -5,8 +5,26 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 06:00:34 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 06:01:32 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>OpenAI releases GPT-6.3 Astra with native motion and audio processing</title>
+      <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
+      <guid isPermaLink="false">2026-12-15-openai-gpt-6-3-astra</guid>
+      <pubDate>Mon, 14 Dec 2026 14:44:59 +0000</pubDate>
+      <description>OpenAI released GPT-6.3 Astra, its new flagship model, with direct motion and audio processing, a persistent mode for tasks lasting hours, and unchanged API pricing from GPT-6.2 Astra.</description>
+      <ai:importance>10</ai:importance>
+      <ai:category>Model Release</ai:category>
+    </item>
+    <item>
+      <title>OpenAI preprint claims a proof of the abc conjecture</title>
+      <link>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</link>
+      <guid isPermaLink="false">2026-12-15-openai-abc-conjecture-preprint</guid>
+      <pubDate>Mon, 14 Dec 2026 14:44:59 +0000</pubDate>
+      <description>OpenAI published an 82-page preprint claiming an explicit proof of the abc conjecture and an extension to every fixed number field; the potentially major result remains subject to independent verification.</description>
+      <ai:importance>9</ai:importance>
+      <ai:category>Research</ai:category>
+    </item>
     <item>
       <title>Anthropic says catastrophic risk from its internal AI model is uncertain</title>
       <link>https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf</link>
