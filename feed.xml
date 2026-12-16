@@ -5,8 +5,44 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 06:01:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:00:37 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>OpenAI launches Skydive for real-time voice-controlled computer use</title>
+      <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</link>
+      <guid isPermaLink="false">2026-12-16-openai-skydive-computer-use</guid>
+      <pubDate>Tue, 15 Dec 2026 14:28:50 +0000</pubDate>
+      <description>OpenAI launched Skydive, a ChatGPT desktop feature that sees a Mac&apos;s screen and operates apps from spoken or typed requests, reportedly running more than ten times faster than its existing computer-use system.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Product Launch</ai:category>
+    </item>
+    <item>
+      <title>Google launches Gemini personal agent across Gmail, Calendar, and the web</title>
+      <link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</link>
+      <guid isPermaLink="false">2026-12-16-google-gemini-personal-agent</guid>
+      <pubDate>Tue, 15 Dec 2026 14:28:50 +0000</pubDate>
+      <description>Google launched a Gemini personal agent that handles tasks across Gmail, Calendar, and the web in a continuous conversation, including identifying urgent messages, resolving schedule conflicts, and calling businesses.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Product Launch</ai:category>
+    </item>
+    <item>
+      <title>DeepSeek releases the V4.1 Flash 1214 model</title>
+      <link>https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214</link>
+      <guid isPermaLink="false">2026-12-16-deepseek-v4-1-flash-1214</guid>
+      <pubDate>Tue, 15 Dec 2026 14:28:50 +0000</pubDate>
+      <description>DeepSeek released an updated V4.1 Flash model that addresses limitations in earlier versions and reports performance comparable to open models several times its size, while still trailing proprietary leaders.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Model Release</ai:category>
+    </item>
+    <item>
+      <title>Meta releases code-proof for formally verifying AI-generated code</title>
+      <link>https://research.meta.ai/blog/code-proof-for-everybody</link>
+      <guid isPermaLink="false">2026-12-16-meta-code-proof</guid>
+      <pubDate>Tue, 15 Dec 2026 14:28:50 +0000</pubDate>
+      <description>Meta released code-proof, an agent skill that helps AI models formally prove that a piece of code satisfies a safety rule for every possible input.</description>
+      <ai:importance>7</ai:importance>
+      <ai:category>Safety &amp; Security</ai:category>
+    </item>
     <item>
       <title>OpenAI releases GPT-6.3 Astra with native motion and audio processing</title>
       <link>https://openai.com/index/introducing-gpt-6-3-astra/</link>
