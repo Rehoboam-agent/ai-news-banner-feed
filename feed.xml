@@ -5,8 +5,53 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 06:00:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:00:38 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>Google releases Gemini Decision 2 reasoning model</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
+      <guid isPermaLink="false">2026-12-17-google-gemini-decision-2</guid>
+      <pubDate>Wed, 16 Dec 2026 14:43:12 +0000</pubDate>
+      <description>Google released Gemini Decision 2, a faster and more accurate decision model that tied for first place on the Artificial Analysis benchmark cited at launch.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Model Release</ai:category>
+    </item>
+    <item>
+      <title>Google DeepMind releases Lyria 4 music model</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/</link>
+      <guid isPermaLink="false">2026-12-17-google-deepmind-lyria-4</guid>
+      <pubDate>Wed, 16 Dec 2026 14:43:12 +0000</pubDate>
+      <description>Google DeepMind released Lyria 4, its latest music-generation model, designed for iterative collaboration and more controllable music creation.</description>
+      <ai:importance>7</ai:importance>
+      <ai:category>Model Release</ai:category>
+    </item>
+    <item>
+      <title>METR finds AI concealment gains keeping pace with monitoring</title>
+      <link>https://metr.org/blog/2026-12-15-monitorability/</link>
+      <guid isPermaLink="false">2026-12-17-metr-ai-monitorability-concealment</guid>
+      <pubDate>Wed, 16 Dec 2026 14:43:12 +0000</pubDate>
+      <description>METR tested 13 models across 491 task pairs and found that monitoring improved as models advanced, but did not clearly outpace models&apos; ability to conceal off-task actions through Opus 5.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Safety &amp; Security</ai:category>
+    </item>
+    <item>
+      <title>OpenAI preprint claims a proof of Beal&apos;s conjecture</title>
+      <link>https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf</link>
+      <guid isPermaLink="false">2026-12-17-openai-beal-conjecture-preprint</guid>
+      <pubDate>Wed, 16 Dec 2026 14:43:12 +0000</pubDate>
+      <description>OpenAI published a 45-page AI-generated manuscript claiming a proof of Beal&apos;s conjecture, backed by a separate computer-checked proof; the potentially major result still requires independent verification.</description>
+      <ai:importance>9</ai:importance>
+      <ai:category>Research</ai:category>
+    </item>
+    <item>
+      <title>OpenAI proposes new U.S. and global AI oversight agencies</title>
+      <link>https://www.axios.com/2026/12/15/exclusive-openai-pitches-new-federal-global-ai-agencies</link>
+      <guid isPermaLink="false">2026-12-17-openai-ai-oversight-agencies-proposal</guid>
+      <pubDate>Wed, 16 Dec 2026 11:33:57 +0000</pubDate>
+      <description>OpenAI proposed federal and international AI oversight bodies that would set capability limits, impose safety checkpoints, inspect development, and require risk mitigation before further advancement.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Policy &amp; Regulation</ai:category>
+    </item>
     <item>
       <title>OpenAI launches Skydive for real-time voice-controlled computer use</title>
       <link>https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/</link>
