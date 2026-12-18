@@ -5,8 +5,44 @@
     <link>https://github.com/Rehoboam-agent/ai-news-banner-feed</link>
     <description>Curated AI news milestones.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 06:00:38 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 06:01:22 +0000</lastBuildDate>
     <ttl>1440</ttl>
+    <item>
+      <title>Google introduces Gemini Titanium for frontier cyber defense</title>
+      <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/</link>
+      <guid isPermaLink="false">2026-12-18-google-gemini-titanium</guid>
+      <pubDate>Thu, 17 Dec 2026 14:40:32 +0000</pubDate>
+      <description>Google introduced Gemini Titanium, a frontier cybersecurity model focused on discovering verified software vulnerabilities and strengthening cyber defense.</description>
+      <ai:importance>9</ai:importance>
+      <ai:category>Safety &amp; Security</ai:category>
+    </item>
+    <item>
+      <title>Meta releases Muse Video 2 and Muse Image 2</title>
+      <link>https://research.meta.ai/blog/muse-video2-and-image2</link>
+      <guid isPermaLink="false">2026-12-18-meta-muse-video-2-image-2</guid>
+      <pubDate>Thu, 17 Dec 2026 14:40:32 +0000</pubDate>
+      <description>Meta released Muse Video 2 and Muse Image 2, its latest models for generating video and images.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Model Release</ai:category>
+    </item>
+    <item>
+      <title>Inference scaling helps AI solve previously unsolved math problems</title>
+      <link>https://epoch.ai/publications/inference-scaling-research-mathematics</link>
+      <guid isPermaLink="false">2026-12-18-epoch-ai-inference-scaling-math</guid>
+      <pubDate>Thu, 17 Dec 2026 14:40:32 +0000</pubDate>
+      <description>Epoch AI found that larger inference budgets and multi-agent runs kept improving performance on hard mathematics, with models solving six problems that had no previously published solution.</description>
+      <ai:importance>9</ai:importance>
+      <ai:category>Research</ai:category>
+    </item>
+    <item>
+      <title>Anthropic and Arm partner on a standard for AI-operated hardware</title>
+      <link>https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices</link>
+      <guid isPermaLink="false">2026-12-18-anthropic-arm-mhs-hardware-standard</guid>
+      <pubDate>Thu, 17 Dec 2026 11:37:01 +0000</pubDate>
+      <description>Anthropic and Arm partnered on the MHS software standard, intended to help AI agents remotely operate machinery across robotics, science, and manufacturing.</description>
+      <ai:importance>8</ai:importance>
+      <ai:category>Infrastructure</ai:category>
+    </item>
     <item>
       <title>Google releases Gemini Decision 2 reasoning model</title>
       <link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/</link>
